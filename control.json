@@ -1,8 +1,8 @@
 {
  "datos": {
   "tipo": "control",
-  "numero": "20261209145634",
-  "fecha": "2026-12-09 14:56",
+  "numero": "20261209145720",
+  "fecha": "2026-12-09 14:57",
   "app_habilitada": true,
   "mensaje_bloqueo": "El uso de la aplicación está deshabilitado por el administrador.",
   "version_minima": "2.0.1",
@@ -16,5 +16,5 @@
    }
   }
  },
- "firma": "8eJC8nQ7Bz+ggTDisvfWyONBFiM0qgWr+yrXdk8QSgVig69zPHkyJI2ACM/4ZPl5Sufd3+05W7H/OiSFBJYRDg=="
+ "firma": "nCS5ErwByZWuw5bYQpaQEVFdu+DSfvx+Is3wO9tn9OCkZMZmqkvw3Uk1PQLBSqIjy4bqrcUL+9DfZ2t31a+gBA=="
 }
