@@ -1,12 +1,12 @@
 {
  "datos": {
   "tipo": "actualizacion",
-  "version": "2.0.4",
-  "fecha": "2026-12-09 14:57",
-  "notas": "Corrección: la activación de usuarios de otras computadoras se publica siempre.",
-  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.4/paquete-2.0.4.bin",
-  "sha256": "6c24495aff24361f8459ca6cf2d1bcfe655c17be2f7306b4a70a277ec18383d2",
-  "tam": 4419980
+  "version": "2.0.5",
+  "fecha": "2026-12-09 14:58",
+  "notas": "Publicación en línea más robusta para activar usuarios.",
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.5/paquete-2.0.5.bin",
+  "sha256": "bcd6fdfa331aa23bfab423ed33f1e98dff7ba4dacd2c6d27ec02db23873d6e66",
+  "tam": 4420260
  },
- "firma": "IcEqXHJq8+0S4qXpC7bGGruxPhGnqNnbElTNqp0u8rQDrc0D15GZgymS42U6ZgMCjy1CmrmFelqjaOziGXPGAg=="
+ "firma": "dOa6SFBqkdUjByY9XtIgo+wfvdfDiYZyoFi67hSeCAD4WQGmYpyvwQonU3QiQuZfYTnKfjlZxLjRKv8km5SFCw=="
 }
