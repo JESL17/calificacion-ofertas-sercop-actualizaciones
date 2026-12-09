@@ -1,12 +1,12 @@
 {
  "datos": {
   "tipo": "actualizacion",
-  "version": "2.0.7",
-  "fecha": "2026-12-09 15:27",
-  "notas": "Nuevo: boton Ayuda (manual de uso) y boton Reportar un problema; los errores de la app se reportan solos al administrador. Se quito el boton Pegar codigo (las solicitudes llegan solas).",
-  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.7/paquete-2.0.7.bin",
-  "sha256": "13d59f056730c941fbad50370ca690b9b0a35f87b1247165a657afacb60874f1",
-  "tam": 4438820
+  "version": "2.0.8",
+  "fecha": "2026-12-09 15:32",
+  "notas": "Consultar a Claude directamente desde la app (convalidacion, calificacion y conclusiones) con la cuenta de Claude de cada usuario, y asistente Configurar Claude Code. Se mantiene copiar y pegar / extension.",
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.8/paquete-2.0.8.bin",
+  "sha256": "a050371b37e94f105504e5ab0e27bfd7de84c68ef19f130877cc63dab272d46f",
+  "tam": 4447012
  },
- "firma": "CsDXO7M5gQfCAqABfYRtfF1ClQemAX31cuvny778bxAGnCVeQafkDC+hBeQEMORKtpHMPO9sn7ca7p8zx7koAA=="
+ "firma": "GG51Ok6ujWaRwcgEXNFtewwle25dm8F5DMGBfwg50zk17y8U55XQ+BqDSfeZfJxbgNcIgnBFfvS+Y/jpICMYCA=="
 }
