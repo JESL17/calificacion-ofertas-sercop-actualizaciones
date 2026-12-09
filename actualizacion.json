@@ -1,12 +1,12 @@
 {
  "datos": {
   "tipo": "actualizacion",
-  "version": "2.0.8",
-  "fecha": "2026-12-09 15:32",
-  "notas": "Consultar a Claude directamente desde la app (convalidacion, calificacion y conclusiones) con la cuenta de Claude de cada usuario, y asistente Configurar Claude Code. Se mantiene copiar y pegar / extension.",
-  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.8/paquete-2.0.8.bin",
-  "sha256": "a050371b37e94f105504e5ab0e27bfd7de84c68ef19f130877cc63dab272d46f",
-  "tam": 4447012
+  "version": "2.0.9",
+  "fecha": "2026-12-09 15:54",
+  "notas": "Avance en vivo de la consulta a Claude, verificacion de normativa, carpeta de normativa por usuario e historial de consultas por proceso (ver y continuar la conversacion).",
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.9/paquete-2.0.9.bin",
+  "sha256": "3f95fa3efebd762aebd40c86035be02a4e8d78fdfaf74ef59380a0808d67cdbc",
+  "tam": 4453112
  },
- "firma": "GG51Ok6ujWaRwcgEXNFtewwle25dm8F5DMGBfwg50zk17y8U55XQ+BqDSfeZfJxbgNcIgnBFfvS+Y/jpICMYCA=="
+ "firma": "NXljku4Qsb99c2pmFcO/t+x67X/yCpkA69AMJAGqeNvmNkiRW7yZhwWNstLumjpY1PBS8xWPYDEdd2PGC/vDCQ=="
 }
