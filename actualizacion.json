@@ -1,12 +1,12 @@
 {
  "datos": {
   "tipo": "actualizacion",
-  "version": "2.0.1",
-  "fecha": "2026-12-09 14:40",
-  "notas": "Actualizaciones automáticas por internet y activación de usuarios de otras computadoras con un código.",
-  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.1/paquete-2.0.1.bin",
-  "sha256": "3e0a62709579399bfee10f314edd65cd71c0f81fe88fb55c39d110872ffcf43f",
-  "tam": 4411468
+  "version": "2.0.2",
+  "fecha": "2026-12-09 14:49",
+  "notas": "Extensión para Claude de escritorio: las consultas se revisan sin copiar ni pegar (cierre y abra Claude una vez).",
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.2/paquete-2.0.2.bin",
+  "sha256": "e7e13b22f06ba61e0ac59f93c7f539707a8f1a75e8fd443ba82c8d1168582f0c",
+  "tam": 4419020
  },
- "firma": "9fLVQPG/3fO5O7B9wi05/mCtMCiq8m5qsVN11dPP04BohzUNPKcM2KDWV/ZIuDLDlToAKd94lKLFlkHWIpdFDw=="
+ "firma": "43beqwDW0ijN5ydI4iFnYSOLB1cYXtv7I4aC+5eC45s4SSZskz1kR7SYglXZX3zvNRAKMvTMEIVHYgX3Pxs+CA=="
 }
