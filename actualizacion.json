@@ -1,0 +1,12 @@
+{
+ "datos": {
+  "tipo": "actualizacion",
+  "version": "2.0.1",
+  "fecha": "2026-12-09 14:40",
+  "notas": "Actualizaciones automáticas por internet y activación de usuarios de otras computadoras con un código.",
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.1/paquete-2.0.1.bin",
+  "sha256": "3e0a62709579399bfee10f314edd65cd71c0f81fe88fb55c39d110872ffcf43f",
+  "tam": 4411468
+ },
+ "firma": "9fLVQPG/3fO5O7B9wi05/mCtMCiq8m5qsVN11dPP04BohzUNPKcM2KDWV/ZIuDLDlToAKd94lKLFlkHWIpdFDw=="
+}
