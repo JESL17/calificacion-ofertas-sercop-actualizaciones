@@ -1,12 +1,12 @@
 {
  "datos": {
   "tipo": "actualizacion",
-  "version": "2.0.5",
-  "fecha": "2026-12-09 14:58",
-  "notas": "Publicación en línea más robusta para activar usuarios.",
-  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.5/paquete-2.0.5.bin",
-  "sha256": "bcd6fdfa331aa23bfab423ed33f1e98dff7ba4dacd2c6d27ec02db23873d6e66",
-  "tam": 4420260
+  "version": "2.0.6",
+  "fecha": "2026-12-09 15:12",
+  "notas": "Las solicitudes de cuenta y de cambio de clave llegan solas al administrador (aviso con Aceptar / Rechazar), sin enviar codigos. Si la app no abre por archivos mezclados, ofrece repararse sola.",
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.6/paquete-2.0.6.bin",
+  "sha256": "2d6b6d5db2f3effb21e2706f10fb29230b2102f3cbbbf26f59792a84a7090f4b",
+  "tam": 4426212
  },
- "firma": "dOa6SFBqkdUjByY9XtIgo+wfvdfDiYZyoFi67hSeCAD4WQGmYpyvwQonU3QiQuZfYTnKfjlZxLjRKv8km5SFCw=="
+ "firma": "t4RzcXrqC/vBt/Seg7TyvzSK1ymW2qXonp2cByue2Uxi3fG8ESnj2DQPFZFVSLaKZnRRmYrFqyn1uZi5IeS8DQ=="
 }
