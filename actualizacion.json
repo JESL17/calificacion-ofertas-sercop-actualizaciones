@@ -1,12 +1,12 @@
 {
  "datos": {
   "tipo": "actualizacion",
-  "version": "2.0.9",
-  "fecha": "2026-12-09 15:54",
-  "notas": "Avance en vivo de la consulta a Claude, verificacion de normativa, carpeta de normativa por usuario e historial de consultas por proceso (ver y continuar la conversacion).",
-  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.9/paquete-2.0.9.bin",
-  "sha256": "3f95fa3efebd762aebd40c86035be02a4e8d78fdfaf74ef59380a0808d67cdbc",
-  "tam": 4453112
+  "version": "2.0.10",
+  "fecha": "2026-12-10 08:23",
+  "notas": "",
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v2.0.10/paquete-2.0.10.bin",
+  "sha256": "de46b2962e0a438dc7be5c36b328d3be550c5305252e22577492eb86e64b3110",
+  "tam": 4476452
  },
- "firma": "NXljku4Qsb99c2pmFcO/t+x67X/yCpkA69AMJAGqeNvmNkiRW7yZhwWNstLumjpY1PBS8xWPYDEdd2PGC/vDCQ=="
+ "firma": "CYlFJ7BVNbNgCkNNCRYNUoGhUvYtH6ZpFEpTu8sjV6b9GSK7ZTvYHoFmI5UO5MivK7IDa55rhMGHQkvwCewxBg=="
 }
