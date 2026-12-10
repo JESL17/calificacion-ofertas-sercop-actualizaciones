@@ -1,4 +1,4 @@
 {
- "datos": "{\"app_habilitada\": true, \"cuentas\": {\"6e6389bbc6289e1a\": {\"activo\": true, \"ids\": [\"8EF647A2C5\"], \"restablecer\": []}, \"ac5686eca35a7fd2\": {\"activo\": true, \"ids\": [\"7E3821F429\"], \"restablecer\": []}}, \"fecha\": \"2026-12-10 11:51\", \"mensaje_bloqueo\": \"\", \"numero\": \"20261210115148\", \"tipo\": \"control_inspecciones\", \"version_minima\": \"2.6\"}",
- "firma": "kxy7pDedQOflZo4WiXmupkyYqHql8iVecyqK+Bx+/8Jf4WKCHSvRD9ayoLwFMmVccNYNwlUvXKnqxEn5V1bQDA=="
+ "datos": "{\"app_habilitada\": true, \"cuentas\": {\"6e6389bbc6289e1a\": {\"activo\": true, \"ids\": [\"8EF647A2C5\"], \"restablecer\": []}, \"ac5686eca35a7fd2\": {\"activo\": true, \"ids\": [\"7E3821F429\"], \"restablecer\": []}}, \"fecha\": \"2026-12-10 11:53\", \"mensaje_bloqueo\": \"\", \"numero\": \"20261210115314\", \"tipo\": \"control_inspecciones\", \"version_minima\": \"2.6\"}",
+ "firma": "wPFIhq5K1MTh5+XbChnuTREVl3wUIdHPqjBNpMfZOKY3gYBQqR1VBOhL+DWQLHMAejRH53EU8LkLcchSQ7VwAg=="
 }
