@@ -1,4 +1,4 @@
 {
- "datos": "{\"fecha\": \"2026-12-10 10:30\", \"notas\": \"\", \"sha256\": \"d24cae4dc4316e59afebd64fa043326399a543c698ea8425e9629b1d0468ce85\", \"tam\": 18344857, \"tipo\": \"actualizacion_inspecciones\", \"url\": \"https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/inspecciones-v2.8-18/inspecciones-2.8-18.bin\", \"version\": \"2.8\", \"versionCode\": 18}",
- "firma": "5PvY94S93DsQ8NLNujB/iNWe90CMgSVhPHfoKVBYw+dzMFpf7r377g1e58JrmVqlALEMPQnKoGGX6JLrPstZBw=="
+ "datos": "{\"fecha\": \"2026-12-10 10:33\", \"notas\": \"\", \"sha256\": \"ded3444ef6dbbfcc75c71723b14457d45ef63455fbd31aa38e71537f0d316d99\", \"tam\": 18344857, \"tipo\": \"actualizacion_inspecciones\", \"url\": \"https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/inspecciones-v2.8-18/inspecciones-2.8-18.bin\", \"version\": \"2.8\", \"versionCode\": 18}",
+ "firma": "jfJ0Vrk6x+0VU7v7HMMg82CeL17PmVKoYjZBzm7ycfM6aBirej1Ey+rzXieYfQZyxyRH6p0sis1f9mqezOEGCQ=="
 }
