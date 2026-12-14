@@ -1,7 +1,7 @@
 {
  "datos": {
   "tipo": "control",
-  "numero": "20261214104842",
+  "numero": "20261214104856",
   "fecha": "2026-12-14 10:48",
   "app_habilitada": true,
   "mensaje_bloqueo": "El uso de la aplicación está deshabilitado por el administrador.",
@@ -12,17 +12,17 @@
      "13041BBE"
     ],
     "activo": true,
-    "restablecer": [],
-    "cargo": "Analista de Agua Potable 2"
+    "restablecer": []
    },
    "6dc67073b9569292": {
     "ids": [
      "E8490328"
     ],
     "activo": true,
-    "restablecer": []
+    "restablecer": [],
+    "cargo": "Analista de Alcantarillado 2"
    }
   }
  },
- "firma": "rH52xbYa8SXhRAyF2lMTLesd2P6lsV/jhwnPFecFQeP6TA7sd+UsZ4/O8qeIrd7w0LcTaywork7R9GZs+QGMBQ=="
+ "firma": "D86ud6C5ucQAXeHWYlUYTVl1azQ6NFB1rqA95k1YTLRHdz55+V+4YkRz6Yu2UlZTmXhVYwwB6rtZZeNV0rMMAw=="
 }
