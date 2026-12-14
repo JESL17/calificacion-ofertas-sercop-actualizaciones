@@ -1,8 +1,8 @@
 {
  "datos": {
   "tipo": "control",
-  "numero": "20261214104856",
-  "fecha": "2026-12-14 10:48",
+  "numero": "20261214104915",
+  "fecha": "2026-12-14 10:49",
   "app_habilitada": true,
   "mensaje_bloqueo": "El uso de la aplicación está deshabilitado por el administrador.",
   "version_minima": "2.0.1",
@@ -12,7 +12,8 @@
      "13041BBE"
     ],
     "activo": true,
-    "restablecer": []
+    "restablecer": [],
+    "cargo": "Analista de Agua Potable 2"
    },
    "6dc67073b9569292": {
     "ids": [
@@ -24,5 +25,5 @@
    }
   }
  },
- "firma": "D86ud6C5ucQAXeHWYlUYTVl1azQ6NFB1rqA95k1YTLRHdz55+V+4YkRz6Yu2UlZTmXhVYwwB6rtZZeNV0rMMAw=="
+ "firma": "fzQAgdy5KFtXEQxwLvbhCZTu3XSECl58DgamKPGjLLRmdvSkaDdgNjaaZu1JGsL+vrVLOKH7PU16V/FP1B2WCQ=="
 }
