@@ -1,12 +1,12 @@
 {
  "datos": {
   "tipo": "actualizacion",
-  "version": "3.0.2",
-  "fecha": "2026-12-15 08:35",
+  "version": "3.0.3",
+  "fecha": "2026-12-28 14:25",
   "notas": "",
-  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v3.0.2/paquete-3.0.2.bin",
-  "sha256": "4a837884649baf4fce85d1e54d8aacb50a77e5ff1ea2aabfdeb61ecfce244e2a",
-  "tam": 4552312
+  "url": "https://github.com/JESL17/calificacion-ofertas-sercop-actualizaciones/releases/download/v3.0.3/paquete-3.0.3.bin",
+  "sha256": "b5e7475bfbfbee161e118e15db446d96f6acf967365ee8975710fffa5f0dd4f3",
+  "tam": 4615352
  },
- "firma": "65rEvEVQuMwLPZYjWxkjq62kfHNF/ydc3s6yZOxG80jpSqrt3D11rBRrcKStWsvHOgZZtOBARdM5AWl0v7sMCQ=="
+ "firma": "8zHubixkAuuiNkrKXf+bi3WqP7OWP2kLV9xzaf+f+zzgEyM5bYz3vwcVhGwi8/5dA5GS+/6zKKzHeoCrcmN0Dw=="
 }
